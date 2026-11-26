@@ -7,17 +7,17 @@ __pycache__/
 .env.*
 
 # Django
-staticfiles/
-media/
+Web/staticfiles/
+Web/media/
 *.sqlite3
 
 # Flutter
-mobile/.dart_tool/
-mobile/.flutter-plugins
-mobile/.flutter-plugins-dependencies
-mobile/.packages
-mobile/build/
-mobile/android/local.properties
+Mobile/.dart_tool/
+Mobile/.flutter-plugins
+Mobile/.flutter-plugins-dependencies
+Mobile/.packages
+Mobile/build/
+Mobile/android/local.properties
 
 # IDE
 .idea/
